@@ -1,15 +1,16 @@
 ---
-title: Fort Hood Shooter Nidal Hasan Executed By Firing Squad
+title: Fort Hood Shooter Nidal Hasan Executed by Firing Squad
 type: wire
-source_name: TMZ
-source_url: 'https://www.tmz.com/2026/12/05/nidal-hasan-dead/'
+source_name: Rolling Stone
+source_url: >-
+  https://www.rollingstone.com/politics/politics-news/fort-hood-shooter-nidal-hasan-executed-firing-squad-1235670490/
 date: '2026-12-05'
-category: Splits & Sparks
+category: Music
 tag: DEVELOPING
 excerpt: >-
-  Nidal Hasan -- the infamous ex-soldier who opened fire on his comrades at Fort
-  Hood, Texas, in 2009 -- has died by firing squad. Members of the United Stat
+  After Supreme Court denied emergency appeal, 14-soldier firing squad executed
+  Army doctor who killed 14 people at military base in November 2009 mass shoot
 image: >-
-  https://imagez.tmz.com/image/a5/16by9/2026/12/02/a520c754cadd4d86bc6a9b4f21faae92_xl.jpg
+  https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2308427253.jpg?w=1600&#038;h=900&#038;crop=1
 ---
-Nidal Hasan -- the infamous ex-soldier who opened fire on his comrades at Fort Hood, Texas, in 2009 -- has died by firing squad. Members of the United States Army executed Hasan at Fort Hood Saturday ... more than 17 yea…
+After Supreme Court denied emergency appeal, 14-soldier firing squad executed Army doctor who killed 14 people at military base in November 2009 mass shooting
