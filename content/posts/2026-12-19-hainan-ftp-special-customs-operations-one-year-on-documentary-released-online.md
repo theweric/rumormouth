@@ -5,7 +5,7 @@ title: >-
 type: release
 source_name: PR Newswire — Entertainment & Media
 source_url: >-
-  https://www.prnewswire.com/news-releases/hainan-ftp-special-customs-operations-one-year-on-documentary-released-online-302972212.html
+  https://www.prnewswire.com/news-releases/hainan-ftp-special-customs-operations-one-year-on-documentary-released-online-302972242.html
 date: '2026-12-19'
 category: Industry
 tag: PRESS RELEASE
