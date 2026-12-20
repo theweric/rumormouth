@@ -11,8 +11,8 @@ category: Film & TV
 tag: DEVELOPING
 excerpt: >-
   Timothée Chalamet closed out his latest “Saturday Night Live” hosting gig with
-  a surprise rally against artificial intelligence and demand for guardrails o
+  a surprise rally against artificial intelligence and a demand for guardrails
 image: >-
   https://variety.com/wp-content/uploads/2026/12/Saturday-Night-Live-goodnights.jpg
 ---
-Timothée Chalamet closed out his latest “Saturday Night Live” hosting gig with a surprise rally against artificial intelligence and demand for guardrails on the technology. “Hey, I want to say one thing,” Chalamet said w…
+Timothée Chalamet closed out his latest “Saturday Night Live” hosting gig with a surprise rally against artificial intelligence and a demand for guardrails on the technology. “Hey, I want to say one thing,” Chalamet said…
