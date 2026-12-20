@@ -8,12 +8,12 @@ date: '2026-12-19'
 category: Red Carpet
 tag: DEVELOPING
 excerpt: >-
-  Kim Kardashian isn’t skimming on her looks for the holidays.
+  Kim Kardashian isn’t skimming on her fashion for the holidays.
 
   The Kardashians star stepped out in a sizzling look, complete with a shorter
-  hairstyle, for th
+  hairstyle, for 
 image: >-
   https://akns-images.eonline.com/eol_images/Entire_Site/20261219/bd1119e3-27a6-48cb-8c40-ddb3acd2cb3c_1797715772.jpg
 ---
-Kim Kardashian isn’t skimming on her looks for the holidays.
-The Kardashians star stepped out in a sizzling look, complete with a shorter hairstyle, for the SKIMS holiday party in Los Angeles Dec....
+Kim Kardashian isn’t skimming on her fashion for the holidays.
+The Kardashians star stepped out in a sizzling look, complete with a shorter hairstyle, for the SKIMS holiday party in Los Angeles...
