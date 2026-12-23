@@ -9,8 +9,8 @@ source_url: >-
 date: '2026-12-23'
 category: Music
 tag: DEVELOPING
-excerpt: "Fereirra alleged that “Chains of Love” on the Wuthering Heights\_soundtrack was based largely on her old demos"
+excerpt: "Ferreira alleged that “Chains of Love” on the Wuthering Heights\_soundtrack was based largely on her old demos"
 image: >-
   https://www.rollingstone.com/wp-content/uploads/2026/12/charli-xcx-Sky-Ferreira-wuthering-heights.jpg?w=1600&#038;h=900&#038;crop=1
 ---
-Fereirra alleged that “Chains of Love” on the Wuthering Heights soundtrack was based largely on her old demos
+Ferreira alleged that “Chains of Love” on the Wuthering Heights soundtrack was based largely on her old demos
